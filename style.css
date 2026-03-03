@@ -1,0 +1,22 @@
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: green;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 50px;
+  background: greenyellow;
+  border: 2px solid;
+  border-radius: 50px;
+}
+button{
+    color: red;
+    background-color: yellow;}
+    button:hover {
+    background-color: blue;
